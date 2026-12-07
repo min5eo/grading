@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local API credentials
+.env
+.env.*
+!.env.example
+
+# Student records and local database (never commit real grades)
+/data/scr.csv
+/data/scr.xls
+/data/scr.xlsx
+/stat2030.db
+/stat2030.db-*
